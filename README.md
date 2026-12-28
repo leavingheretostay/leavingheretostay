@@ -1,45 +1,17 @@
 <div align="center">
 
-<img src="./dive.svg" width="600" alt="Nasir, a physics postgraduate from Kashmir, underwater" />
+<img src="./dive.svg" width="600" alt="Nasir, a physics postgraduate from Kashmir. An atom is mostly empty space, so is a blank page. Projects: 9cr, Whisper and a portfolio. Just a boy on the yellow brick road, searching for the wiz." />
 
 <br><br>
 
-<table>
-<tr>
-<td align="center">
-<br>
-<a href="https://9cr.pages.dev"><kbd>&nbsp;<br>&nbsp; 🏮 &nbsp; <b>L I G H T &nbsp; T H E &nbsp; L A N T E R N</b> &nbsp;<br>&nbsp;</kbd></a>
-<br>
-<sub><i>9cr · poems, books and music</i></sub>
-<br><br>
-</td>
-</tr>
-<tr>
-<td align="center">
-<br>
-<a href="https://github.com/leavingheretostay/Whisper"><kbd>&nbsp;<br>&nbsp; 🍾 &nbsp; <b>O P E N &nbsp; T H E &nbsp; B O T T L E</b> &nbsp;<br>&nbsp;</kbd></a>
-<br>
-<sub><i>Whisper · messages without names</i></sub>
-<br><br>
-</td>
-</tr>
-<tr>
-<td align="center">
-<br>
-<a href="https://whois9cr.pages.dev"><kbd>&nbsp;<br>&nbsp; 🪼 &nbsp; <b>F O L L O W &nbsp; T H E &nbsp; G L O W</b> &nbsp;<br>&nbsp;</kbd></a>
-<br>
-<sub><i>Portfolio · the longer story</i></sub>
-<br><br>
-</td>
-</tr>
-</table>
+<a href="https://9cr.pages.dev"><img height="42" src="https://img.shields.io/badge/9CR-LIGHT_THE_LANTERN-d98a0b?style=for-the-badge&labelColor=06212f" alt="9cr: light the lantern" /></a>
 
-<br>
+<a href="https://github.com/leavingheretostay/Whisper"><img height="42" src="https://img.shields.io/badge/WHISPER-OPEN_THE_BOTTLE-0e7c8c?style=for-the-badge&labelColor=06212f" alt="Whisper: open the bottle" /></a>
 
-<sub>〰️ &nbsp; 〰️ &nbsp; 〰️</sub>
+<a href="https://whois9cr.pages.dev"><img height="42" src="https://img.shields.io/badge/PORTFOLIO-FOLLOW_THE_GLOW-8a3ffc?style=for-the-badge&labelColor=06212f" alt="Portfolio: follow the glow" /></a>
 
 <br><br>
 
-<a href="mailto:9crlone@gmail.com"><kbd>&nbsp;<br>&nbsp; ✉️ &nbsp; <b>Send word to the surface</b> &nbsp;<br>&nbsp;</kbd></a>
+<a href="mailto:9crlone@gmail.com"><img height="42" src="https://img.shields.io/badge/SEND_WORD-TO_THE_SURFACE-1d5f8a?style=for-the-badge&labelColor=06212f&logo=gmail&logoColor=white" alt="Email: send word to the surface" /></a>
 
 </div>
