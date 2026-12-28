@@ -4,14 +4,9 @@
 
 <br><br>
 
-<a href="https://9cr.pages.dev"><img height="42" src="https://img.shields.io/badge/9CR-LIGHT_THE_LANTERN-d98a0b?style=for-the-badge&labelColor=06212f" alt="9cr: light the lantern" /></a>
-
-<a href="https://github.com/leavingheretostay/Whisper"><img height="42" src="https://img.shields.io/badge/WHISPER-OPEN_THE_BOTTLE-0e7c8c?style=for-the-badge&labelColor=06212f" alt="Whisper: open the bottle" /></a>
-
-<a href="https://whois9cr.pages.dev"><img height="42" src="https://img.shields.io/badge/PORTFOLIO-FOLLOW_THE_GLOW-8a3ffc?style=for-the-badge&labelColor=06212f" alt="Portfolio: follow the glow" /></a>
-
-<br><br>
-
-<a href="mailto:9crlone@gmail.com"><img height="42" src="https://img.shields.io/badge/SEND_WORD-TO_THE_SURFACE-1d5f8a?style=for-the-badge&labelColor=06212f&logo=gmail&logoColor=white" alt="Email: send word to the surface" /></a>
+<a href="https://9cr.pages.dev"><img src="https://img.shields.io/badge/LIGHT_THE_LANTERN-0b3142?style=for-the-badge" alt="Light the lantern: 9cr" /></a><br>
+<a href="https://github.com/leavingheretostay/Whisper"><img src="https://img.shields.io/badge/OPEN_THE_BOTTLE-0b3142?style=for-the-badge" alt="Open the bottle: Whisper" /></a><br>
+<a href="https://whois9cr.pages.dev"><img src="https://img.shields.io/badge/FOLLOW_THE_GLOW-0b3142?style=for-the-badge" alt="Follow the glow: portfolio" /></a><br>
+<a href="mailto:9crlone@gmail.com"><img src="https://img.shields.io/badge/SEND_WORD_TO_THE_SURFACE-0b3142?style=for-the-badge" alt="Send word to the surface: email" /></a>
 
 </div>
