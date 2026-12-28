@@ -1,15 +1,45 @@
 <div align="center">
 
-<img src="./dive.svg" width="600" alt="Nasir, a physics postgraduate from Kashmir. An atom is mostly empty space, so is a blank page. Projects: 9cr, Whisper and a portfolio. Just a boy on the yellow brick road, searching for the wiz." />
+<img src="./dive.svg" width="600" alt="Nasir, a physics postgraduate from Kashmir, underwater" />
 
 <br><br>
 
-<a href="https://9cr.pages.dev"><img src="https://img.shields.io/badge/LIGHT%20THE%20LANTERN-d98a0b?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTkgMWg2djNIOXpNNiA1aDEybDIgM0g0ek02IDloMTJxMiA1IDAgMTBINlE0IDE0IDYgOXpNNyAyMGgxMGwtMiAzSDl6Ii8%2BPC9zdmc%2B" alt="Light the lantern: visit 9cr" /></a>
-<a href="https://github.com/leavingheretostay/Whisper"><img src="https://img.shields.io/badge/OPEN%20THE%20BOTTLE-0e7c8c?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEwIDFoNHYzaC00ek05IDVoNnYzcTMgMiAzIDV2OXEwIDEtMSAxSDdxLTEgMC0xLTF2LTlxMC0zIDMtNXoiLz48L3N2Zz4%3D" alt="Open the bottle: Whisper" /></a>
-<a href="https://whois9cr.pages.dev"><img src="https://img.shields.io/badge/FOLLOW%20THE%20GLOW-8a3ffc?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMgMTJRMyAyIDEyIDJ0OSAxMHEtMy0yLTQuNTAwIDBxLTItMi00LjUwMCAwcS0yLjUwMC0yLTQuNTAwIDBxLTEuNTAwLTItNC41MDAgMHoiLz48cGF0aCBkPSJNNyAxM3EtMiAzIDAgNXQwIDVNMTIgMTNxMiAzIDAgNXQwIDVNMTcgMTNxLTIgMyAwIDV0MCA1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS42Ii8%2BPC9zdmc%2B" alt="Follow the glow: my portfolio" /></a>
+<table>
+<tr>
+<td align="center">
+<br>
+<a href="https://9cr.pages.dev"><kbd>&nbsp;<br>&nbsp; 🏮 &nbsp; <b>L I G H T &nbsp; T H E &nbsp; L A N T E R N</b> &nbsp;<br>&nbsp;</kbd></a>
+<br>
+<sub><i>9cr · poems, books and music</i></sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br>
+<a href="https://github.com/leavingheretostay/Whisper"><kbd>&nbsp;<br>&nbsp; 🍾 &nbsp; <b>O P E N &nbsp; T H E &nbsp; B O T T L E</b> &nbsp;<br>&nbsp;</kbd></a>
+<br>
+<sub><i>Whisper · messages without names</i></sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br>
+<a href="https://whois9cr.pages.dev"><kbd>&nbsp;<br>&nbsp; 🪼 &nbsp; <b>F O L L O W &nbsp; T H E &nbsp; G L O W</b> &nbsp;<br>&nbsp;</kbd></a>
+<br>
+<sub><i>Portfolio · the longer story</i></sub>
+<br><br>
+</td>
+</tr>
+</table>
+
+<br>
+
+<sub>〰️ &nbsp; 〰️ &nbsp; 〰️</sub>
 
 <br><br>
 
-<a href="mailto:9crlone@gmail.com">Send word to the surface</a>
+<a href="mailto:9crlone@gmail.com"><kbd>&nbsp;<br>&nbsp; ✉️ &nbsp; <b>Send word to the surface</b> &nbsp;<br>&nbsp;</kbd></a>
 
 </div>
