@@ -1,25 +1,79 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:2d2d44,100:c97b4a&height=180&section=header&text=Srinagar%2C%20Kashmir%20%E2%80%94%202%3A14%20AM&fontSize=28&fontColor=f5f0e8&animation=fadeIn&fontAlignY=42&desc=physics%20graduate%20%C2%B7%20curious%20builder&descAlignY=62&descSize=14" width="100%" alt="Srinagar, Kashmir — 2:14 AM" />
+<br>
 
-### I build things at hours I should be sleeping.
+<sub>N A S I R &nbsp; · &nbsp; K A S H M I R</sub>
 
-No CS degree. C fundamentals, an HTML education still in progress,
-and a stubborn habit of finishing what I start — then deploying it
-so it can embarrass me in public.
+## An atom is mostly empty space.<br>So is a blank page.
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Lora&italic=true&size=22&duration=60&pause=1800&color=C98A1B&center=true&vCenter=true&width=360&lines=I+like+what+can+happen+there." alt="I like what can happen there." />
 
-[![Portfolio](https://img.shields.io/badge/whois9cr.pages.dev-C97B4A?style=for-the-badge&labelColor=1a1a2e&logoColor=f5f0e8)](https://whois9cr.pages.dev)
-[![Email](https://img.shields.io/badge/9crlone@gmail.com-C97B4A?style=for-the-badge&labelColor=1a1a2e&logoColor=f5f0e8)](mailto:9crlone@gmail.com)
+✦
+
+I spent my master’s thesis on nuclear properties.<br>
+Now I build small places on the internet,<br>
+with C and HTML fundamentals and AI as a co-pilot.
+
+<br>
+
+· · ·
+
+### Things I’ve left on the internet
+
+**[9cr](https://9cr.pages.dev)**<br>
+*a room with the lamp on*<br>
+Poetry, books, music and a guestbook.<br>
+<sub><a href="https://9cr.pages.dev">step inside</a> &nbsp;/&nbsp; <a href="https://github.com/leavingheretostay/9cr">read the code</a></sub>
+
+<br>
+
+**[Whisper](https://github.com/leavingheretostay/Whisper)**<br>
+*for things said without a name*<br>
+Anonymous messaging.<br>
+<sub>React · TypeScript · Supabase · Tailwind CSS</sub>
+
+<br>
+
+**[Portfolio](https://whois9cr.pages.dev)**<br>
+*the longer version*<br>
+The thesis, the projects and the person around them.
+
+<br>
+
+· · ·
+
+### In the margins
+
+Books & poetry · Cricket · Battlefield<br>
+Teaching · Editing · Mathematics, just because
+
+<br>
+
+<details>
+<summary><b>What’s on the desk</b></summary>
+<br>
+
+Learning HTML, properly.<br>
+Turning 9cr into something useful.<br>
+Explaining whatever I ship.
+
+</details>
+
+<br>
+
+· · ·
+
+### Write to me
+
+About a junior role, a freelance project,<br>
+or a book I should read next.
+
+**[9crlone@gmail.com](mailto:9crlone@gmail.com)**
+
+<br>
+
+✦
+
+<em>Just a boy on the yellow brick road,<br>searching for the wiz.</em>
 
 </div>
-
----
-
-The gap between an idea and a live product is smaller than it looks.
-I keep proving this to myself, one small thing at a time.
-
-I don't have a body of statistics. I have a body of work.
-Every project below is live. Every one taught me something I couldn't
-have learned from a tutorial.
