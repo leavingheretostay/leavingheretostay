@@ -4,9 +4,19 @@
 
 <br><br>
 
-<a href="https://9cr.pages.dev"><img src="https://img.shields.io/badge/LIGHT_THE_LANTERN-0b3142?style=for-the-badge" alt="Light the lantern: 9cr" /></a><br>
-<a href="https://github.com/leavingheretostay/Whisper"><img src="https://img.shields.io/badge/OPEN_THE_BOTTLE-0b3142?style=for-the-badge" alt="Open the bottle: Whisper" /></a><br>
-<a href="https://whois9cr.pages.dev"><img src="https://img.shields.io/badge/FOLLOW_THE_GLOW-0b3142?style=for-the-badge" alt="Follow the glow: portfolio" /></a><br>
-<a href="mailto:9crlone@gmail.com"><img src="https://img.shields.io/badge/SEND_WORD_TO_THE_SURFACE-0b3142?style=for-the-badge" alt="Send word to the surface: email" /></a>
+<h3><a href="https://9cr.pages.dev">Light the lantern</a></h3>
+<sub><em>9cr · poems, books and music</em></sub>
+
+<h3><a href="https://github.com/leavingheretostay/Whisper">Open the bottle</a></h3>
+<sub><em>Whisper · messages without names</em></sub>
+
+<h3><a href="https://whois9cr.pages.dev">Follow the glow</a></h3>
+<sub><em>Portfolio · the longer story</em></sub>
+
+<br><br>
+
+✦
+
+<p><a href="mailto:9crlone@gmail.com"><em>Send word to the surface</em></a></p>
 
 </div>
