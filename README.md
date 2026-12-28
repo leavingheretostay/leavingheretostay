@@ -1,72 +1,94 @@
 <div align="center">
 
-<br/>
+<img src="assets/intro-dark.svg" alt="A thin line of warm light across a dark field" width="720" />
 
-### *Srinagar, Kashmir — 3:41 AM*
+### Srinagar, Kashmir — 2:14 AM
 
-<br/>
+I'm a physics graduate who builds things at hours I should be sleeping.
 
-I'm a physics graduate. I don't have a CS degree.
-
-I have a laptop, C fundamentals, and a habit of building things
-at hours I should be sleeping.
-
-<br/>
-
-<img src="YOUR-OWN-IMAGE-OR-NOTHING" width="420" />
-
-<br/>
-
-*this is where I build*
-
-<br/>
+No CS degree. C fundamentals, an HTML education still in progress,
+and a stubborn habit of finishing what I start — then deploying it
+so it can embarrass me in public.
 
 </div>
 
 ---
 
-I learned to code the way you learn a language by moving to a country —
-badly, loudly, and by necessity.
+The gap between an idea and a live product is smaller than it looks.
+I keep proving this to myself, one small thing at a time.
 
-**C** taught me how memory thinks. **HTML** taught me that structure is a form
-of care. **AI** taught me that being stuck is temporary if you're willing to
-ask better questions.
-
-Everything on this page is **live**. I don't keep drafts. If it's here,
-I shipped it, broke it, fixed it, and wrote down what it taught me.
+I don't have a body of statistics. I have a body of work.
+Every project below is live. Every one taught me something I couldn't
+have learned from a tutorial.
 
 ---
 
-### what I've made
+## The work
 
-**→ [9cr](https://whois9cr.pages.dev)**
-*My corner of the internet. Music, poetry, a gallery, a wall where strangers sign their names.*
-[code](https://github.com/leavingheretostay/9cr)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**→ [Whisper]([your-vercel-url])**
-*An anonymous messaging app. Built because I wanted to know what honesty sounds like without a name attached.*
-[code](https://github.com/leavingheretostay/Whisper)
+**9cr** · *a corner of the internet*
+
+Music, poetry, a gallery, a wall where strangers sign their names.
+Built because I wanted to know what it feels like when a website
+belongs to a person instead of a company.
+
+*SvelteKit · Supabase · Cloudflare Pages*
+
+[visit](https://whois9cr.pages.dev) · [code](https://github.com/leavingheretostay/9cr)
+
+</td>
+<td width="50%" valign="top">
+
+**Whisper** · *honesty without a name*
+
+An anonymous messaging platform. Built to learn what happens to a
+conversation when the sender disappears.
+
+*Vite · Supabase · Vercel*
+
+[visit](https://your-whisper-url.vercel.app) · [code](https://github.com/leavingheretostay/Whisper)
+
+</td>
+</tr>
+</table>
 
 ---
 
-### what I'm doing now
+## How I build
 
-Learning HTML properly — the way you learn a grammar you skipped.
-Turning 9cr from something I *look at* into something a stranger can *use*.
-Applying for roles I'm not sure I'll get, and building anyway.
+<img src="assets/icons.svg" alt="C, HTML, AI-assisted workflow, deployed" width="360" />
+
+I use AI the way a writer uses a dictionary — to get unstuck.
+The decisions, the design, the deployment, and the *why* are mine.
+If a recruiter asks me to explain a line, I can. That's the test I hold myself to.
+
+---
+
+## Right now
+
+- Turning 9cr from something I look at into something a stranger can use
+- Getting properly comfortable with HTML, one page at a time
+- Applying for roles I'm not sure I'll get, and building anyway
 
 ---
 
 <div align="center">
 
-<br/>
-
-*"I don't know if this becomes a job. I know it becomes a body of work."*
-
-<br/>
-
-<a href="https://whois9cr.pages.dev">whois9cr.pages.dev</a> · <a href="mailto:9crlone@gmail.com">9crlone@gmail.com</a>
+<img src="assets/divider.svg" alt="" width="240" />
 
 <br/><br/>
+
+*I don't know if this becomes a job. I know it becomes a body of work.*
+
+<br/><br/>
+
+[whois9cr.pages.dev](https://whois9cr.pages.dev) · [9crlone@gmail.com](mailto:9crlone@gmail.com)
+
+<br/>
+
+<img src="assets/closing-dark.svg" alt="" width="720" />
 
 </div>
